@@ -7,9 +7,9 @@
   <meta name="description" content="Walk through Mylapore and a fictional Chennai airport terminal. Find the clues, check the stories, and solve the cases.">
   <title>Chennai: Five Mysteries</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-B83qj9Ky.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-CSmvLjAQ.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DRwEsyMO.css">
+  <script type="module" crossorigin src="./assets/index-CADMxALz.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-Dx8dM1Y9.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DM7akVbZ.css">
 </head>
 <body>
   <header class="mast">
@@ -33,7 +33,7 @@
             <nav class="menu-actions" id="main-menu-actions" aria-label="Main menu" aria-busy="true">
               <button id="menu-play" type="button" class="primary menu-button" disabled>Play</button>
               <button id="menu-options" type="button" class="quiet menu-button" disabled>Options</button>
-              <button id="menu-exit" type="button" class="quiet menu-button" disabled>Exit</button>
+              <button id="menu-exit" type="button" class="quiet menu-button" aria-haspopup="dialog" disabled>Exit</button>
             </nav>
           </div>
           <figure id="case-spotlight" class="case-spotlight" data-case="mylapore">
@@ -124,7 +124,7 @@
       <section class="stage-panel" id="case-stage" aria-label="Walkable apartment building">
         <div class="viewport">
           <div id="world" tabindex="0" aria-label="Game scene. Use the arrow keys or W A S D to move."></div>
-          <div class="world-top"><span class="area-label"><b></b> <span id="area">Mylapore Lane</span></span></div>
+          <div id="world-location" class="world-top"><span class="area-label"><b></b> <span id="area">Mylapore Lane</span></span></div>
           <div class="lead-marker named-lead" id="lead-marker" aria-hidden="true" hidden><span></span><b id="lead-marker-text">Next</b></div>
           <div class="touch-controls" aria-label="Touch movement"><button type="button" data-move="ArrowUp" aria-label="Move up">▲</button><button type="button" data-move="ArrowLeft" aria-label="Move left">◀</button><button type="button" data-move="ArrowDown" aria-label="Move down">▼</button><button type="button" data-move="ArrowRight" aria-label="Move right">▶</button></div>
         </div>
@@ -150,7 +150,6 @@
         </div>
       </section>
       <aside class="dossier findings" aria-labelledby="findings-title">
-        <div id="case-map-dock" hidden></div>
         <h2 id="findings-title">What you’ve found</h2>
         <div id="case-timing" class="airport-time-strip" hidden></div>
         <p id="findings-empty">Nothing saved yet. Clues and answers appear here after you save them.</p>
@@ -160,5 +159,13 @@
     </section>
   </main>
   <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <dialog id="exit-confirm" aria-labelledby="exit-question" aria-describedby="exit-detail">
+    <h2 id="exit-question">Exit the game?</h2>
+    <p id="exit-detail">Your saved progress will be kept.</p>
+    <form method="dialog" class="exit-actions">
+      <button id="exit-no" class="primary" type="submit" value="no" autofocus>No</button>
+      <button id="exit-yes" class="quiet danger" type="submit" value="yes">Yes</button>
+    </form>
+  </dialog>
 </body>
 </html>
