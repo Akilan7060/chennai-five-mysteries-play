@@ -7,9 +7,9 @@
   <meta name="description" content="Walk through Mylapore and a fictional Chennai airport terminal. Find the clues, check the stories, and solve the cases.">
   <title>Chennai: Five Mysteries</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-C1GobfL3.js"></script>
+  <script type="module" crossorigin src="./assets/index-CGN7TAH5.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-CSmvLjAQ.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DFw5U9Ju.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-C4RLCArD.css">
 </head>
 <body>
   <header class="mast">
@@ -118,7 +118,7 @@
         </div>
         <div class="guide-footer">
           <p id="status" class="status" role="status"></p>
-          <span id="suspect-progress" hidden>Suspects checked <strong id="suspect-count">0 / 4</strong></span>
+          <span id="suspect-progress" hidden><span id="suspect-label">Suspects checked</span> <strong id="suspect-count">0 / 4</strong></span>
         </div>
       </section>
       <section class="stage-panel" id="case-stage" aria-label="Walkable apartment building">
@@ -129,16 +129,16 @@
           <div class="touch-controls" aria-label="Touch movement"><button type="button" data-move="ArrowUp" aria-label="Move up">▲</button><button type="button" data-move="ArrowLeft" aria-label="Move left">◀</button><button type="button" data-move="ArrowDown" aria-label="Move down">▼</button><button type="button" data-move="ArrowRight" aria-label="Move right">▶</button></div>
         </div>
         <details class="minimap" id="minimap" open>
-          <summary>Mini map</summary>
+          <summary id="map-summary">Mini map</summary>
           <svg id="minimap-plan" viewBox="0 0 320 178" role="img" aria-label="Floor plan. The mint arrow marks your position. The gold marker and dotted line mark the next stop and route." aria-describedby="minimap-next"></svg>
           <p id="minimap-next" class="minimap-next">Next: Apartment 14B</p>
         </details>
-        <div class="stage-controls">
+        <div class="stage-controls" id="case-controls">
           <span id="control-reminders"><kbd>WASD</kbd> Move <kbd>E</kbd> Interact</span>
           <details id="field-tools" class="field-tools">
             <summary id="field-tools-toggle">Tools</summary>
             <div class="tool-drawer" aria-label="Optional game tools">
-              <div class="tool-buttons"><button id="toggle-view" class="quiet" type="button">Use 2D map</button><button id="help" class="quiet" type="button">How to play</button><button id="briefing" class="quiet" type="button">Case briefing</button></div>
+              <div class="tool-buttons" id="field-tool-buttons"><button id="toggle-view" class="quiet" type="button">Use 2D map</button><button id="help" class="quiet" type="button">How to play</button><button id="briefing" class="quiet" type="button">Case briefing</button></div>
               <details id="nearby-extras" class="case-recap nearby-extras" hidden><summary id="nearby-label">Optional things nearby</summary><div id="extra-actions"></div></details>
               <details id="optional-rooms" class="case-recap room-browser" hidden>
                 <summary>Explore optional rooms</summary>
@@ -150,7 +150,9 @@
         </div>
       </section>
       <aside class="dossier findings" aria-labelledby="findings-title">
+        <div id="case-map-dock" hidden></div>
         <h2 id="findings-title">What you’ve found</h2>
+        <div id="case-timing" class="airport-time-strip" hidden></div>
         <p id="findings-empty">Nothing saved yet. Clues and answers appear here after you save them.</p>
         <div id="finding-groups"></div>
       </aside>
