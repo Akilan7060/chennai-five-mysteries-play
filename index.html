@@ -7,46 +7,44 @@
   <meta name="description" content="Walk through Mylapore and a fictional Chennai airport terminal. Find the clues, check the stories, and solve the cases.">
   <title>Chennai: Five Mysteries</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-CADMxALz.js"></script>
+  <script type="module" crossorigin src="./assets/index-CvP7cVn2.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-Dx8dM1Y9.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DM7akVbZ.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-nymCqcE0.css">
 </head>
 <body>
   <header class="mast">
-    <div class="brand"><img src="./mark.svg" alt="" width="36" height="36"><div>CHENNAI<span>FIVE MYSTERIES</span></div></div>
-    <div class="case-heading"><h1 id="game-title" tabindex="-1">Mylapore Mystery</h1><span id="case-badge" class="case-badge" hidden>● CASE OPEN</span></div>
+    <div class="case-heading">
+      <div class="case-index" id="case-number" aria-label="Case 1">01</div>
+      <h1 id="game-title" tabindex="-1">Mylapore Mystery</h1><span id="case-badge" class="case-badge" hidden>Case closed</span>
+    </div>
     <nav id="game-tools" class="mast-actions" aria-label="Game controls" hidden>
-      <button id="back-to-levels" class="quiet" type="button">Levels</button>
-      <button id="notebook" class="quiet accent" type="button">Notes <span id="clue-count">0</span></button>
+      <button id="notebook" class="quiet accent" type="button" aria-haspopup="dialog" aria-keyshortcuts="N">Notes <span id="clue-count">0</span></button>
       <button id="pause-game" class="quiet pause-button" type="button" aria-haspopup="dialog" aria-keyshortcuts="Escape">Pause</button>
     </nav>
   </header>
   <main>
-    <section id="home-screen" class="menu-screen" aria-labelledby="home-title">
-      <header class="menu-head"><h1 id="home-title" tabindex="-1">Case desk</h1><span class="desk-tag">CHENNAI · FIELD CASES</span></header>
-      <div class="menu-content">
-        <div class="home-dashboard">
-          <div class="home-actions">
-            <span class="home-kicker">A Chennai detective game</span>
-            <h2>Trust the evidence.</h2>
-            <p>Walk the scene, check the stories, and make your case.</p>
-            <nav class="menu-actions" id="main-menu-actions" aria-label="Main menu" aria-busy="true">
-              <button id="menu-play" type="button" class="primary menu-button" disabled>Play</button>
-              <button id="menu-options" type="button" class="quiet menu-button" disabled>Options</button>
-              <button id="menu-exit" type="button" class="quiet menu-button" aria-haspopup="dialog" disabled>Exit</button>
-            </nav>
-          </div>
-          <figure id="case-spotlight" class="case-spotlight" data-case="mylapore">
-            <figcaption><span id="spotlight-number">Case 01 · Mylapore</span><strong id="spotlight-title">Murder at Apartment 14B</strong><small id="spotlight-status">Start here</small></figcaption>
-          </figure>
+    <section id="home-screen" class="menu-screen title-screen" data-case="mylapore" aria-labelledby="home-title">
+      <div class="menu-content title-layout">
+        <div class="title-actions">
+          <p class="title-kicker">A detective game</p>
+          <h1 id="home-title" tabindex="-1">Chennai<span>Five Mysteries</span></h1>
+          <p class="title-tagline">Trust the evidence.</p>
+          <nav class="menu-actions" id="main-menu-actions" aria-label="Main menu" aria-busy="true">
+            <button id="menu-play" type="button" class="primary menu-button" disabled>Play<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+            <button id="menu-options" type="button" class="quiet menu-button" disabled>Options</button>
+            <button id="menu-exit" type="button" class="quiet menu-button" aria-haspopup="dialog" disabled>Exit</button>
+          </nav>
+        </div>
+        <div class="case-spotlight">
+          <span id="spotlight-number">Case 01 · Mylapore</span><strong id="spotlight-title">Murder at Apartment 14B</strong><small id="spotlight-status">Start here</small>
         </div>
       </div>
     </section>
 
-    <section id="levels-screen" class="menu-screen" aria-labelledby="levels-title" hidden>
-      <header class="menu-head"><h1 id="levels-title" tabindex="-1">Select a level</h1><button id="levels-back" type="button" class="quiet">Back</button></header>
+    <section id="levels-screen" class="menu-screen campaign-screen" aria-labelledby="levels-title" hidden>
+      <header class="menu-head"><div><p class="kicker">Campaign</p><h1 id="levels-title" tabindex="-1">Choose a case</h1></div><button id="levels-back" type="button" class="quiet">Back</button></header>
       <div class="menu-content">
-        <ol class="levels-list" aria-label="Five campaign levels">
+        <ol class="levels-list" aria-label="Five campaign cases">
           <li class="level-card available">
             <span class="level-number" aria-hidden="true">01</span>
             <div class="level-copy"><h2>Murder at Apartment 14B</h2><p>Mylapore <span id="level-one-state" hidden></span></p></div>
@@ -106,18 +104,15 @@
     <section id="game-screen" aria-labelledby="game-title" hidden>
     <div class="layout field-layout focused-layout">
       <section class="mission-guide" aria-labelledby="lead-text">
-        <div class="guide-top">
-          <ol id="case-phases" class="case-phases" aria-label="Investigation phases"><li>1. Search 14B</li><li>2. Check suspects</li><li>3. Decide</li></ol>
-        </div>
+        <ol id="case-phases" class="case-phases" aria-label="Investigation phases"><li>1. Search 14B</li><li>2. Suspects</li><li>3. Decide</li></ol>
         <div class="guide-task">
           <header class="task-heading">
-            <div class="guide-location"><span class="kicker">DO THIS NOW</span><span id="step-location"></span></div>
+            <div class="guide-location"><span class="kicker">Objective</span><span id="step-location"></span></div>
             <h2 id="lead-text"></h2><p id="step-direction"></p>
           </header>
           <div class="guide-action"><button id="guide" class="primary guide-button" type="button" aria-describedby="action-hint">Walk to Apartment 14B</button><p id="action-hint" aria-live="polite">Press the gold button to walk there.</p></div>
         </div>
         <div class="guide-footer">
-          <p id="status" class="status" role="status"></p>
           <span id="suspect-progress" hidden><span id="suspect-label">Suspects checked</span> <strong id="suspect-count">0 / 4</strong></span>
         </div>
       </section>
@@ -134,7 +129,7 @@
           <p id="minimap-next" class="minimap-next">Next: Apartment 14B</p>
         </details>
         <div class="stage-controls" id="case-controls">
-          <span id="control-reminders"><kbd>WASD</kbd> Move <kbd>E</kbd> Interact</span>
+          <span id="control-reminders"><kbd>WASD</kbd> Move <kbd>E</kbd> Interact <kbd>N</kbd> Notes</span>
           <details id="field-tools" class="field-tools">
             <summary id="field-tools-toggle">Tools</summary>
             <div class="tool-drawer" aria-label="Optional game tools">
@@ -149,12 +144,7 @@
           </details>
         </div>
       </section>
-      <aside class="dossier findings" aria-labelledby="findings-title">
-        <h2 id="findings-title">What you’ve found</h2>
-        <div id="case-timing" class="airport-time-strip" hidden></div>
-        <p id="findings-empty">Nothing saved yet. Clues and answers appear here after you save them.</p>
-        <div id="finding-groups"></div>
-      </aside>
+      <div class="field-toast"><p id="status" role="status"></p></div>
     </div>
     </section>
   </main>
