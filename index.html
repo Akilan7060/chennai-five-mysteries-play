@@ -7,9 +7,9 @@
   <meta name="description" content="Walk through Mylapore and a fictional Chennai airport terminal. Find the clues, check the stories, and solve the cases.">
   <title>Chennai: Five Mysteries</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-fqi9s2Xe.js"></script>
+  <script type="module" crossorigin src="./assets/index-BCeRab5y.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-CLo9ULph.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CkT2G9HU.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-CKw0Af9U.css">
 </head>
 <body>
   <header class="mast">
@@ -18,15 +18,15 @@
       <h1 id="game-title" tabindex="-1">Mylapore Mystery</h1><span id="case-badge" class="case-badge" hidden>Case closed</span>
     </div>
     <nav id="game-tools" class="mast-actions" aria-label="Game controls" hidden>
-      <button id="notebook" class="quiet accent" type="button" aria-haspopup="dialog" aria-keyshortcuts="N"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM8 3v18m3-13h5m-5 4h5"/></svg> Notes <span id="clue-count">0</span></button>
-      <button id="pause-game" class="quiet pause-button" type="button" aria-haspopup="dialog" aria-keyshortcuts="Escape"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></svg> Pause</button>
+      <button id="notebook" class="quiet accent" type="button" aria-haspopup="dialog" aria-keyshortcuts="N"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM8 3v18m3-13h5m-5 4h5"/></svg><span class="hud-button-label">Notes</span><span id="clue-count">0</span></button>
+      <button id="pause-game" class="quiet pause-button" type="button" aria-haspopup="dialog" aria-keyshortcuts="Escape"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></svg><span class="hud-button-label">Pause</span></button>
     </nav>
   </header>
   <main>
     <section id="home-screen" class="menu-screen title-screen" data-case="mylapore" aria-labelledby="home-title">
       <div class="menu-content title-layout">
         <div class="title-actions">
-          <p class="title-kicker">A Chennai detective story</p>
+          <p class="title-kicker">A detective game</p>
           <h1 id="home-title" tabindex="-1">Chennai<span>Five Mysteries</span></h1>
           <nav class="menu-actions" id="main-menu-actions" aria-label="Main menu" aria-busy="true">
             <button id="menu-play" type="button" class="primary menu-button" disabled>Play<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
@@ -34,12 +34,12 @@
             <button id="menu-exit" type="button" class="quiet menu-button" aria-haspopup="dialog" disabled>Exit</button>
           </nav>
         </div>
-        <div class="title-location" aria-hidden="true"><span>13°05′ N &nbsp; 80°16′ E</span><span>Chennai, India</span></div>
+        <div class="title-location"><span>Featured chapter</span><strong id="title-district">01 · Mylapore</strong></div>
       </div>
     </section>
 
     <section id="levels-screen" class="menu-screen campaign-screen" data-chapter="1" aria-labelledby="levels-title" hidden>
-      <header class="chapter-header"><h1 id="levels-title" tabindex="-1">Select chapter</h1><button id="levels-back" type="button" class="quiet">Back</button></header>
+      <header class="chapter-header"><h1 id="levels-title" tabindex="-1">Choose a level</h1><button id="levels-back" type="button" class="quiet">Back</button></header>
       <div class="menu-content chapter-content">
         <ol class="levels-list" aria-label="Campaign chapters">
           <li class="level-card available">
@@ -50,7 +50,7 @@
           <li class="level-card locked" id="level-two-card" hidden>
             <span class="level-number">Chapter 02 · Chennai Airport</span>
             <div class="level-copy"><h2>The Timed Threat</h2><p>Two times tell different stories. Find out which one matters.</p><span class="chapter-state" id="level-two-state" hidden></span></div>
-            <span id="level-two-lock" class="level-status">Finish Level 1</span><button id="level-two-play" class="primary" type="button" hidden>Play Level 2</button>
+            <span id="level-two-lock" class="level-status">Locked · Solve Level 1</span><button id="level-two-play" class="primary" type="button" hidden>Play Level 2</button>
           </li>
           <li class="level-card planned" hidden>
             <span class="level-number">Chapter 03 · Chennai Museum</span>
@@ -70,11 +70,11 @@
         </ol>
         <nav class="chapter-nav" aria-label="Browse chapters">
           <button id="chapter-prev" type="button" aria-label="Previous chapter" class="quiet">‹</button>
-          <button type="button" data-chapter="1" aria-label="Chapter 1: Mylapore" aria-pressed="true" class="quiet">01</button>
-          <button type="button" data-chapter="2" aria-label="Chapter 2: Chennai Airport" aria-pressed="false" class="quiet">02</button>
-          <button type="button" data-chapter="3" aria-label="Chapter 3: Chennai Museum" aria-pressed="false" class="quiet">03</button>
-          <button type="button" data-chapter="4" aria-label="Chapter 4: Chennai Central" aria-pressed="false" class="quiet">04</button>
-          <button type="button" data-chapter="5" aria-label="Chapter 5: Chennai Streets" aria-pressed="false" class="quiet">05</button>
+          <button type="button" data-chapter="1" aria-label="Chapter 1: Mylapore" aria-pressed="true" class="quiet"><strong>01</strong><small>Mylapore</small></button>
+          <button type="button" data-chapter="2" aria-label="Chapter 2: Chennai Airport" aria-pressed="false" class="quiet"><strong>02</strong><small>Airport</small></button>
+          <button type="button" data-chapter="3" aria-label="Chapter 3: Chennai Museum" aria-pressed="false" class="quiet"><strong>03</strong><small>Museum</small></button>
+          <button type="button" data-chapter="4" aria-label="Chapter 4: Chennai Central" aria-pressed="false" class="quiet"><strong>04</strong><small>Central</small></button>
+          <button type="button" data-chapter="5" aria-label="Chapter 5: Chennai Streets" aria-pressed="false" class="quiet"><strong>05</strong><small>Streets</small></button>
           <button id="chapter-next" type="button" aria-label="Next chapter" class="quiet">›</button>
         </nav>
         <p class="sr-only" id="chapter-announcement" aria-live="polite"></p>
@@ -111,19 +111,19 @@
     <section id="game-screen" aria-labelledby="game-title" hidden>
     <div class="layout field-layout focused-layout">
       <section class="mission-guide" aria-labelledby="lead-text">
-        <div class="objective-phase"><span id="phase-label" class="kicker">Search 14B</span><ol id="case-phases" class="case-phases" aria-label="Investigation phases"><li>Search 14B</li><li>Suspects</li><li>Decide</li></ol></div>
-        <header class="task-heading">
-          <h2 id="lead-text"></h2>
-          <div class="guide-location"><span id="step-location"></span><span id="goal-distance" hidden></span></div>
-          <p id="step-direction"></p>
-        </header>
-        <span id="suspect-progress" hidden><span id="suspect-label">Suspects checked</span> <strong id="suspect-count">0 / 4</strong></span>
+        <header class="task-heading"><h2 id="lead-text"></h2></header>
+        <div class="objective-phase">
+          <span id="phase-label" class="sr-only">Search 14B</span>
+          <ol id="case-phases" class="case-phases" aria-label="Investigation phases"><li>Search 14B</li><li>Suspects</li><li>Decide</li></ol>
+          <span id="suspect-progress" hidden><span id="suspect-label" class="sr-only">Suspects checked</span><strong id="suspect-count">0 / 4</strong></span>
+          <span id="goal-distance" hidden></span>
+        </div>
       </section>
       <section class="stage-panel" id="case-stage" aria-label="Walkable apartment building">
         <div class="viewport">
           <div id="world" tabindex="0" aria-label="Game scene. Use the arrow keys or W A S D to move."></div>
           <span id="area" class="sr-only">Mylapore Lane</span>
-          <button type="button" class="world-waypoint" id="lead-marker" tabindex="-1" hidden><span class="waypoint-text" id="lead-marker-text"></span><span class="waypoint-diamond" aria-hidden="true"></span></button>
+          <button type="button" class="world-waypoint" id="lead-marker" tabindex="-1" hidden><span class="waypoint-text sr-only" id="lead-marker-text"></span><span class="waypoint-diamond" aria-hidden="true"></span></button>
           <div class="touch-controls" aria-label="Touch movement"><button type="button" data-move="ArrowUp" aria-label="Move up">▲</button><button type="button" data-move="ArrowLeft" aria-label="Move left">◀</button><button type="button" data-move="ArrowDown" aria-label="Move down">▼</button><button type="button" data-move="ArrowRight" aria-label="Move right">▶</button></div>
         </div>
         <div class="guide-action"><button id="guide" class="guide-button" type="button" aria-describedby="action-hint">Walk to Apartment 14B</button><p id="action-hint" class="sr-only" aria-live="polite">Use the waypoint to move.</p></div>
@@ -133,10 +133,11 @@
           <p id="minimap-next" class="minimap-next">Next: Apartment 14B</p>
         </details>
         <div class="stage-controls" id="case-controls">
-          <span id="control-reminders"><kbd>WASD</kbd> Move <kbd>E</kbd> Interact <kbd>N</kbd> Notes</span>
+          <span id="control-reminders" aria-label="WASD to move, E to interact, N for notes"><kbd>WASD</kbd> <kbd>E</kbd> <kbd>N</kbd></span>
           <details id="field-tools" class="field-tools">
             <summary id="field-tools-toggle">Tools</summary>
             <div class="tool-drawer" aria-label="Optional game tools">
+              <p class="tool-objective"><strong id="step-location"></strong><span id="step-direction"></span></p>
               <div class="tool-buttons" id="field-tool-buttons"><button id="toggle-view" class="quiet" type="button">Use 2D map</button><button id="help" class="quiet" type="button">How to play</button><button id="briefing" class="quiet" type="button">Case briefing</button></div>
               <details id="nearby-extras" class="case-recap nearby-extras" hidden><summary id="nearby-label">Optional things nearby</summary><div id="extra-actions"></div></details>
               <details id="optional-rooms" class="case-recap room-browser" hidden>

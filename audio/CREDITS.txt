@@ -1,21 +1,23 @@
 CHENNAI: FIVE MYSTERIES — FOOTSTEP AUDIO
 
-The pavement, stair and tile footsteps are edited from “Footsteps on
-different surfaces”, mastered by congusbongus, distributed under Creative
-Commons Attribution 3.0 Unported (CC BY 3.0).
+Pavement: stone steps by Fantozzi, assembled by qubodup as “Fantozzi’s
+Footsteps (Grass/Sand & Stone)”, CC0.
+https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+
+Terminal tile: GboxMikeFozzy’s subway recordings, “Footsteps”, CC0.
+https://opengameart.org/content/footsteps-0
+
+Shoe contact on all three surfaces: leather steps from “Footsteps Leather,
+Cloth, Armor” by HaelDB, CC0.
+https://opengameart.org/content/footsteps-leather-cloth-armor
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Stair tread: “footstep-wood.wav” by swuing, mastered in “Footsteps on
+different surfaces” by congusbongus, Creative Commons Attribution 3.0.
+https://freesound.org/people/swuing/sounds/38876/
 https://opengameart.org/content/footsteps-on-different-surfaces
 https://creativecommons.org/licenses/by/3.0/
 
-Original recordings credited in the pack:
-- “footstep-concrete.wav” and “footstep-wood.wav” by swuing
-  https://freesound.org/people/swuing/sounds/38873/
-  https://freesound.org/people/swuing/sounds/38876/
-- “Squeaky footstep.wav” by ceberation
-  https://freesound.org/people/ceberation/sounds/235524/
-- “Water Footsteps” by EminYILDIRIM
-  https://freesound.org/people/EminYILDIRIM/sounds/608663/
-
-Changes for this game: selected four variants per surface, trimmed the
-onsets, filtered and leveled the recordings, mixed the pavement steps
-with a wet layer, and arranged the samples into short WAV banks.
-The original game theme, button sound, and case-ready sound are separate.
+The game trims and equalizes the recordings, layers a quiet shoe contact,
+and alternates separate takes for the left and right foot. No water splash
+or tile squeak is used. The original theme and interface sounds are separate.
