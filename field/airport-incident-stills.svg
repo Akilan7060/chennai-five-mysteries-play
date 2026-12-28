@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 220" role="img" aria-label="Two illustrated incident stills at 6:10 p.m.">
+<defs>
+  <g id="scene">
+    <rect x="0" y="0" width="350" height="203" rx="10" fill="#304650" stroke="#9aa9a4"/>
+    <path d="M2 135h346v48H2z" fill="#72858d"/><path d="M21 183l51-48m62 48 20-48m82 48-12-48m97 48-37-48" stroke="#9caeae" opacity=".55"/>
+    <rect x="13" y="44" width="322" height="72" fill="#496c7c"/><path d="M100 44v72m78-72v72m80-72v72M13 84h322" stroke="#adc1be" opacity=".45"/>
+    <path d="M22 119h116v13H22zm0 15h124v10H22zm7 11h7v19h-7zm100 0h7v19h-7z" fill="#23393e"/>
+    <path d="M22 111h36v12H22zm41 0h36v12H63zm41 0h36v12h-36z" fill="#79a1a0"/>
+    <rect x="1" y="1" width="348" height="33" rx="9" fill="#13282e"/>
+  </g>
+  <g id="traveller">
+    <path d="M-10 26l-4 30m19-30 11 30" stroke="#202c35" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-13 56h-10m39 0h10" stroke="#18242d" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-13-12q13-8 25 0l3 39h-31z" fill="#93654c"/><path d="M-13-7l-7 28m32-26 10 26" stroke="#93654c" stroke-width="8" stroke-linecap="round"/>
+    <circle cy="-23" r="12" fill="#b68666"/><path d="M-12-24a12 12 0 0 1 24 0h-7l-2-5-7 5z" fill="#212931"/>
+  </g>
+  <g id="bag"><rect x="0" y="0" width="27" height="24" rx="6" fill="#583d37" stroke="#d3a17d" stroke-width="1.5"/><path d="M8 1v-4q5-5 11 0v4" fill="none" stroke="#d3a17d" stroke-width="2"/></g>
+</defs>
+<g transform="translate(8 8)">
+  <use href="#scene"/><use href="#traveller" transform="translate(177 106)"/><use href="#bag" transform="translate(144 131)"/>
+  <text x="15" y="22" font-family="monospace" font-size="14" fill="#f2dcac">STILL A · 6:10 P.M.</text>
+</g>
+<g transform="translate(378 8)">
+  <use href="#scene"/><use href="#bag" transform="translate(144 131)"/><use href="#traveller" transform="translate(280 103) rotate(-7)"/>
+  <path d="M221 91h23l-8-7m8 7-8 7" stroke="#f0d6a5" stroke-width="2" fill="none" opacity=".85"/>
+  <text x="15" y="22" font-family="monospace" font-size="14" fill="#f2dcac">STILL B · 6:10 P.M.</text>
+</g>
+</svg>

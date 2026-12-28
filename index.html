@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b20">
-  <meta name="description" content="Walk the halls of Apartment 14B and solve a fictional Mylapore case in your browser.">
+  <meta name="description" content="Walk through Mylapore and a fictional Chennai airport terminal. Find the clues, check the stories, and solve the cases.">
   <title>Chennai: Five Mysteries</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-g0E1DWE4.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-CO0Ui69k.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DQv1mbwz.css">
+  <script type="module" crossorigin src="./assets/index-pZUr0w8U.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-CSmvLjAQ.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DFw5U9Ju.css">
 </head>
 <body>
   <header class="mast">
@@ -23,14 +23,23 @@
   </header>
   <main>
     <section id="home-screen" class="menu-screen" aria-labelledby="home-title">
-      <header class="menu-head"><h1 id="home-title" tabindex="-1">Main menu</h1></header>
+      <header class="menu-head"><h1 id="home-title" tabindex="-1">Case desk</h1><span class="desk-tag">CHENNAI · FIELD CASES</span></header>
       <div class="menu-content">
-        <div class="menu-image" aria-hidden="true"></div>
-        <nav class="menu-actions" aria-label="Main menu">
-          <button id="menu-play" type="button" class="primary menu-button">Play</button>
-          <button id="menu-options" type="button" class="quiet menu-button">Options</button>
-          <button id="menu-exit" type="button" class="quiet menu-button">Exit</button>
-        </nav>
+        <div class="home-dashboard">
+          <div class="home-actions">
+            <span class="home-kicker">A Chennai detective game</span>
+            <h2>Trust the evidence.</h2>
+            <p>Walk the scene, check the stories, and make your case.</p>
+            <nav class="menu-actions" aria-label="Main menu">
+              <button id="menu-play" type="button" class="primary menu-button">Play</button>
+              <button id="menu-options" type="button" class="quiet menu-button">Options</button>
+              <button id="menu-exit" type="button" class="quiet menu-button">Exit</button>
+            </nav>
+          </div>
+          <figure id="case-spotlight" class="case-spotlight" data-case="mylapore">
+            <figcaption><span id="spotlight-number">Case 01 · Mylapore</span><strong id="spotlight-title">Murder at Apartment 14B</strong><small id="spotlight-status">Start here</small></figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -43,15 +52,15 @@
             <div class="level-copy"><h2>Murder at Apartment 14B</h2><p>Mylapore <span id="level-one-state" hidden></span></p></div>
             <button id="level-one-play" class="primary" type="button">Play Level 1</button>
           </li>
-          <li class="level-card planned">
+          <li class="level-card locked" id="level-two-card">
             <span class="level-number" aria-hidden="true">02</span>
-            <div class="level-copy"><h2>The Timed Threat</h2><p>Chennai Airport</p></div>
-            <span class="level-status">Coming soon</span>
+            <div class="level-copy"><h2>The Timed Threat</h2><p>Chennai Airport <span id="level-two-state" hidden></span></p></div>
+            <span id="level-two-lock" class="level-status">Finish Level 1</span><button id="level-two-play" class="primary" type="button" hidden>Play Level 2</button>
           </li>
           <li class="level-card planned">
             <span class="level-number" aria-hidden="true">03</span>
             <div class="level-copy"><h2>The Missing Statue</h2><p>Chennai Museum</p></div>
-            <span class="level-status">Coming soon</span>
+            <span class="level-status" id="level-three-status">Coming soon</span>
           </li>
           <li class="level-card planned">
             <span class="level-number" aria-hidden="true">04</span>
@@ -112,7 +121,7 @@
           <span id="suspect-progress" hidden>Suspects checked <strong id="suspect-count">0 / 4</strong></span>
         </div>
       </section>
-      <section class="stage-panel" aria-label="Walkable apartment building">
+      <section class="stage-panel" id="case-stage" aria-label="Walkable apartment building">
         <div class="viewport">
           <div id="world" tabindex="0" aria-label="Game scene. Use the arrow keys or W A S D to move."></div>
           <div class="world-top"><span class="area-label"><b></b> <span id="area">Mylapore Lane</span></span></div>

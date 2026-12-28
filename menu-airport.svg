@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" role="img" aria-label="Illustration of a fictional Chennai airport terminal at dusk">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1b354b"/><stop offset=".57" stop-color="#476078"/><stop offset="1" stop-color="#dc9a71"/></linearGradient>
+  <linearGradient id="floor" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#324e5d"/><stop offset="1" stop-color="#142b36"/></linearGradient>
+  <linearGradient id="roof" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0e2030"/><stop offset="1" stop-color="#335367"/></linearGradient>
+  <pattern id="glassgrain" width="47" height="53" patternUnits="userSpaceOnUse"><path d="M8 8l-3 11m39 1-2 9M25 34l-3 12" stroke="#d8ebef" opacity=".14" stroke-width="1"/></pattern>
+  <linearGradient id="lantern"><stop stop-color="#ebbb7e"/><stop offset="1" stop-color="#fcdfae"/></linearGradient>
+</defs>
+<rect width="820" height="500" fill="#182e3c"/>
+<path d="M0 94l820 38v251H0z" fill="url(#sky)"/>
+<path d="M0 283l52-20 73 6 52-14 65 15 42-11 80 7 56-18 73 13 132-29 114 12 81-19v106H0z" fill="#3c4e5f"/>
+<path d="M193 232l125 15 36-4 76-33 19 1-64 39 59-1 24 5-21 8-126 1-25 7-27-1 18-10-62-2z" fill="#c9d5d5" opacity=".66"/>
+<path d="M0 92l820 39v223H0z" fill="url(#glassgrain)"/>
+<path d="M0 333l820 11v156H0z" fill="url(#floor)"/>
+<path d="M0 383h820M0 440h820M419 329L188 500m239-168 10 168m14-174 288 174M369 329 0 465" fill="none" stroke="#83a3a6" stroke-opacity=".27" stroke-width="2"/>
+<path d="M0 0h820v140L0 92z" fill="url(#roof)"/>
+<path d="M0 37l820 58m-820-40 820 59M95 0l-60 91M261 0l-54 100M444 0l-67 110M626 0l-75 122M810 0l-75 133" stroke="#557182" stroke-width="5" opacity=".6"/>
+<path d="M0 69l820 53" fill="none" stroke="url(#lantern)" stroke-width="6" opacity=".92"/>
+<path d="M0 102l820 37M0 248l820-2M88 106v230m156-223v226m145-218v220m143-213v215m144-207v207m139-199v209" stroke="#203441" stroke-width="8"/>
+<path d="M0 330l820 17" stroke="#839fb0" stroke-width="5"/>
+<path d="M0 357l820 15" stroke="#9e7b64" stroke-opacity=".45" stroke-width="3"/>
+<g transform="translate(80 154)">
+  <rect width="260" height="54" rx="5" fill="#112d38" stroke="#a8c5bc" stroke-width="2"/>
+  <text x="19" y="23" fill="#f9e3b3" font-size="19" font-family="system-ui" font-weight="750">CHENNAI TERMINAL</text>
+  <text x="19" y="42" fill="#a9cbca" font-size="12" font-family="monospace" letter-spacing="2">CASE 02 · EVENING</text>
+</g>
+<g transform="translate(522 260)">
+  <path d="M-18 70h220l15 65H-32z" fill="#142a32" opacity=".55"/>
+  <path d="M0 63h184v16H-5zM14 78h7v36h-7zm154 0h7v36h-7z" fill="#121f2c"/>
+  <path d="M0 24q0-9 8-9h43v48H0zm60-9h47v48H60zm56 0h43q7 0 7 8v40h-50z" fill="#315663" stroke="#81a2a4" stroke-width="2.5"/>
+  <path d="M0 71h174M56 36v39m56-39v39m57-39v39" fill="none" stroke="#c4c8b5" stroke-width="3" opacity=".72"/>
+</g>
+<g transform="translate(153 308)"><path d="M0 84h186l22 45H-20z" fill="#142832" opacity=".6"/><path d="M0 13h178v80H0z" fill="#426070"/><path d="M-9 4h195v12H-9z" fill="#cfb38d"/><rect x="18" y="35" width="141" height="34" rx="3" fill="#193b49"/><text x="31" y="57" fill="#fee0a5" font-family="system-ui" font-size="16" font-weight="700">HELP DESK</text></g>
+<path d="M535 462h215m-517 8h-81" stroke="#c6a277" stroke-opacity=".4" stroke-width="2"/>
+</svg>
