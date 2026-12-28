@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b20">
+  <meta name="description" content="Walk the halls of Apartment 14B and solve a fictional Mylapore case in your browser.">
+  <title>Chennai: Five Mysteries</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/index-wA21THCn.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-CO0Ui69k.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DHGPnTm0.css">
+</head>
+<body>
+  <header class="mast">
+    <div class="brand"><img src="./mark.svg" alt="" width="36" height="36"><div>CHENNAI<span>FIVE MYSTERIES</span></div></div>
+    <div class="case-heading"><h1 id="game-title" tabindex="-1">Mylapore Mystery</h1><span id="case-badge" class="case-badge" hidden>● CASE OPEN</span></div>
+    <nav id="game-tools" class="mast-actions" aria-label="Game controls" hidden>
+      <button id="back-to-levels" class="quiet" type="button">Levels</button>
+      <button id="notebook" class="quiet accent" type="button">Notes <span id="clue-count">0</span></button>
+      <button id="pause-game" class="quiet pause-button" type="button" aria-haspopup="dialog" aria-keyshortcuts="Escape">Pause</button>
+    </nav>
+  </header>
+  <main>
+    <section id="home-screen" class="menu-hero" aria-labelledby="home-title">
+      <div class="menu-image" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <h1 id="home-title" tabindex="-1">Chennai: <em>Five Mysteries</em></h1>
+        <p class="menu-description">Walk the streets. Search for clues. Make your case.</p>
+        <div class="hero-actions">
+          <button id="menu-play" type="button" class="primary menu-button"><span>Play</span><span aria-hidden="true">→</span></button>
+          <button id="menu-options" type="button" class="quiet menu-button"><span>Options</span><span aria-hidden="true">⚙</span></button>
+          <button id="menu-exit" type="button" class="quiet menu-button"><span>Exit</span><span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="levels-screen" class="menu-sheet" aria-labelledby="levels-title" hidden>
+      <button id="levels-back" type="button" class="quiet back-button">← Main menu</button>
+      <p class="kicker">CAMPAIGN <span>·</span> 5 CASES</p>
+      <h1 id="levels-title" tabindex="-1">Select a level</h1>
+      <p id="levels-summary" class="menu-description">Start with Mylapore. The other four cases are listed in campaign order.</p>
+      <ol class="levels-list" aria-label="Five campaign levels">
+        <li class="level-card available">
+          <span class="level-number" aria-hidden="true">01</span>
+          <div class="level-copy"><p class="kicker">MYLAPORE</p><h2>Murder at Apartment 14B</h2><p>Search the building and find out who was with Arvind.</p></div>
+          <div class="level-actions"><span id="level-one-state" class="level-status">Playable</span><button id="level-one-play" class="primary" type="button">Play Level 1</button></div>
+        </li>
+        <li class="level-card planned">
+          <span class="level-number" aria-hidden="true">02</span>
+          <div class="level-copy"><p class="kicker">CHENNAI AIRPORT</p><h2>The Timed Threat</h2><p>Compare witness accounts to find who left the bag and when.</p></div><span class="level-status">Coming soon</span>
+        </li>
+        <li class="level-card planned">
+          <span class="level-number" aria-hidden="true">03</span>
+          <div class="level-copy"><p class="kicker">CHENNAI MUSEUM</p><h2>The Missing Statue</h2><p>Distinguish the missing bronze from its replicas.</p></div><span class="level-status">Coming soon</span>
+        </li>
+        <li class="level-card planned">
+          <span class="level-number" aria-hidden="true">04</span>
+          <div class="level-copy"><p class="kicker">CHENNAI CENTRAL</p><h2>The Chain Snatcher</h2><p>Check three suspects across four train services.</p></div><span class="level-status">Coming soon</span>
+        </li>
+        <li class="level-card planned">
+          <span class="level-number" aria-hidden="true">05</span>
+          <div class="level-copy"><p class="kicker">CHENNAI STREETS</p><h2>The Stolen Bike</h2><p>Follow verified sightings and reconstruct the route.</p></div><span class="level-status">Coming soon</span>
+        </li>
+      </ol>
+    </section>
+
+    <section id="options-screen" class="menu-sheet settings-sheet" aria-labelledby="options-title" hidden>
+      <button id="options-back" type="button" class="quiet back-button">← Main menu</button>
+      <p class="kicker">GAME SETTINGS</p><h1 id="options-title" tabindex="-1">Options</h1>
+      <p class="menu-description">Settings apply on this browser and don’t change case progress.</p>
+      <form id="preferences" class="settings-form">
+        <fieldset><legend>Scene display</legend>
+          <label><input type="radio" name="view" value="auto" checked><span><strong>Automatic</strong><small>Use 3D when available; otherwise use a 2D map.</small></span></label>
+          <label><input type="radio" name="view" value="map"><span><strong>2D map</strong><small>Use a lightweight top-down view with the same controls and clues.</small></span></label>
+        </fieldset>
+        <fieldset><legend>Controls</legend>
+          <label><input id="control-hints" type="checkbox" name="hints" checked><span><strong>Show on-screen control hints</strong><small>Keep the movement and interaction reminder at the bottom of the scene.</small></span></label>
+        </fieldset>
+        <fieldset><legend>Audio</legend>
+          <label><input id="theme-music" type="checkbox" name="music" checked><span><strong>Theme music</strong><small>A quiet background score.</small></span></label>
+          <label><input id="footstep-sounds" type="checkbox" name="footsteps" checked><span><strong>Footsteps</strong><small>Hear your steps on wet pavement, stairs, and indoor floors.</small></span></label>
+          <label><input id="button-sounds" type="checkbox" name="sounds" checked><span><strong>Button and alert sounds</strong><small>Play clicks and the sound that announces the final question.</small></span></label>
+          <a class="audio-credits" href="./audio/CREDITS.txt" target="_blank" rel="noopener">Audio credits</a>
+        </fieldset>
+        <p id="settings-status" class="settings-status" role="status"></p>
+        <button id="options-done" class="primary" type="button">Done</button>
+      </form>
+    </section>
+
+    <section id="exit-screen" class="menu-sheet exit-sheet" aria-labelledby="exit-title" hidden>
+      <p class="kicker">CHENNAI: FIVE MYSTERIES</p>
+      <h1 id="exit-title" tabindex="-1">You’ve left the game</h1>
+      <p class="menu-description">You can close this browser tab now. Returning to the menu won’t reset your case.</p>
+      <button id="exit-back" type="button" class="primary">Back to main menu</button>
+    </section>
+
+    <section id="game-screen" aria-labelledby="game-title" hidden>
+    <div class="layout field-layout focused-layout">
+      <section class="mission-guide" aria-labelledby="lead-text">
+        <div class="guide-top">
+          <ol id="case-phases" class="case-phases" aria-label="Investigation phases"><li>1. Search 14B</li><li>2. Check suspects</li><li>3. Decide</li></ol>
+        </div>
+        <div class="guide-task">
+          <header class="task-heading">
+            <div class="guide-location"><span class="kicker">DO THIS NOW</span><span id="step-location"></span></div>
+            <h2 id="lead-text"></h2><p id="step-direction"></p>
+          </header>
+          <div class="guide-action"><button id="guide" class="primary guide-button" type="button" aria-describedby="action-hint">Walk to Apartment 14B</button><p id="action-hint" aria-live="polite">Press the gold button to walk there.</p></div>
+        </div>
+        <div class="guide-footer">
+          <p id="status" class="status" role="status"></p>
+          <span id="suspect-progress" hidden>Suspects checked <strong id="suspect-count">0 / 4</strong></span>
+        </div>
+      </section>
+      <section class="stage-panel" aria-label="Walkable apartment building">
+        <div class="viewport">
+          <div id="world" tabindex="0" aria-label="Game scene. Use the arrow keys or W A S D to move."></div>
+          <div class="world-top"><span class="area-label"><b></b> <span id="area">Mylapore Lane</span></span></div>
+          <div class="lead-marker named-lead" id="lead-marker" aria-hidden="true" hidden><span></span><b id="lead-marker-text">Next</b></div>
+          <div class="touch-controls" aria-label="Touch movement"><button type="button" data-move="ArrowUp" aria-label="Move up">▲</button><button type="button" data-move="ArrowLeft" aria-label="Move left">◀</button><button type="button" data-move="ArrowDown" aria-label="Move down">▼</button><button type="button" data-move="ArrowRight" aria-label="Move right">▶</button></div>
+        </div>
+        <details class="minimap" id="minimap" open>
+          <summary>Mini map</summary>
+          <svg id="minimap-plan" viewBox="0 0 320 178" role="img" aria-label="Floor plan. The mint arrow marks your position. The gold marker and dotted line mark the next stop and route." aria-describedby="minimap-next"></svg>
+          <p id="minimap-next" class="minimap-next">Next: Apartment 14B</p>
+        </details>
+        <div class="stage-controls">
+          <span id="control-reminders"><kbd>WASD</kbd> Move <kbd>E</kbd> Interact</span>
+          <details id="field-tools" class="field-tools">
+            <summary id="field-tools-toggle">Tools</summary>
+            <div class="tool-drawer" aria-label="Optional game tools">
+              <div class="tool-buttons"><button id="toggle-view" class="quiet" type="button">Use 2D map</button><button id="help" class="quiet" type="button">How to play</button><button id="briefing" class="quiet" type="button">Case briefing</button></div>
+              <details id="nearby-extras" class="case-recap nearby-extras" hidden><summary id="nearby-label">Optional things nearby</summary><div id="extra-actions"></div></details>
+              <details id="optional-rooms" class="case-recap room-browser" hidden>
+                <summary>Explore optional rooms</summary>
+                <div><button id="visit-security" class="quiet" type="button">Security Office</button><button id="visit-maintenance" class="quiet" type="button">Maintenance Room</button></div>
+              </details>
+              <p class="tool-info"><span id="render-mode">3D follow view</span> · <span id="save-status" role="status">Progress saved in this browser</span></p>
+            </div>
+          </details>
+        </div>
+      </section>
+      <aside class="dossier findings" aria-labelledby="findings-title">
+        <h2 id="findings-title">What you’ve found</h2>
+        <p id="findings-empty">Nothing saved yet. Clues and answers appear here after you save them.</p>
+        <div id="finding-groups"></div>
+      </aside>
+    </div>
+    </section>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+</body>
+</html>
