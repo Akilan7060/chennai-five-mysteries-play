@@ -4,14 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b20">
-  <meta name="description" content="Walk through Mylapore and a fictional Chennai airport terminal. Find the clues, check the stories, and solve the cases.">
+  <meta name="description" content="Investigate mysteries in Mylapore, at a fictional Chennai airport terminal, and in a museum in Egmore.">
   <title>Chennai: Five Mysteries</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-B-sKSaTt.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-CLo9ULph.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CKw0Af9U.css">
+  <script type="module" crossorigin src="./assets/index-B4thpp4n.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-CpHI1Ssc.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CeDVJXas.css">
 </head>
 <body>
+  <div class="app-shell">
   <header class="mast">
     <div class="case-heading">
       <div class="case-index" id="case-number" aria-label="Case 1">01</div>
@@ -49,13 +50,13 @@
           </li>
           <li class="level-card locked" id="level-two-card" hidden>
             <span class="level-number">Chapter 02 · Chennai Airport</span>
-            <div class="level-copy"><h2>The Timed Threat</h2><p>Two times tell different stories. Find out which one matters.</p><span class="chapter-state" id="level-two-state" hidden></span></div>
+            <div class="level-copy"><h2>The Suitcase Mix-Up</h2><p>Two blue bags and one wrong pickup. Follow the tags.</p><span class="chapter-state" id="level-two-state" hidden></span></div>
             <span id="level-two-lock" class="level-status">Locked · Solve Level 1</span><button id="level-two-play" class="primary" type="button" hidden>Play Level 2</button>
           </li>
-          <li class="level-card planned" hidden>
+          <li class="level-card locked" id="level-three-card" hidden>
             <span class="level-number">Chapter 03 · Chennai Museum</span>
-            <div class="level-copy"><h2>The Missing Statue</h2></div>
-            <span class="level-status" id="level-three-status">Coming soon</span>
+            <div class="level-copy"><h2>The Missing Statue</h2><p>One original bronze. Several identical silhouettes. Look beneath the surface.</p><span class="chapter-state" id="level-three-state" hidden></span></div>
+            <span class="level-status" id="level-three-lock">Locked · Solve Level 2</span><button id="level-three-play" class="primary" type="button" hidden>Play Level 3</button>
           </li>
           <li class="level-card planned" hidden>
             <span class="level-number">Chapter 04 · Chennai Central</span>
@@ -153,6 +154,7 @@
     </div>
     </section>
   </main>
+  </div>
   <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
   <dialog id="exit-confirm" aria-labelledby="exit-question" aria-describedby="exit-detail">
     <h2 id="exit-question">Exit the game?</h2>
