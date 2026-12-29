@@ -7,9 +7,9 @@
   <meta name="description" content="Solve five walkable detective cases across Chennai, from Mylapore and the airport to the museum, Central station, and the city streets.">
   <title>Chennai: Five Mysteries</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-YLWbj_Tf.js"></script>
+  <script type="module" crossorigin src="./assets/index-B4VX2sjx.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-DJqrhIYV.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CG4OKNbm.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-CLhZrzeg.css">
 </head>
 <body>
   <div class="app-shell">
@@ -27,6 +27,7 @@
     <section id="home-screen" class="menu-screen title-screen" data-case="mylapore" aria-labelledby="home-title">
       <div class="menu-content title-layout">
         <div class="title-actions">
+          <div class="title-insignia" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 2.5 45.5 24 24 45.5 2.5 24Z"/><circle cx="21" cy="21" r="7"/><path d="m26.5 26.5 7 7M21 18v6m-3-3h6"/></svg></div>
           <p class="title-kicker">A detective game</p>
           <h1 id="home-title" tabindex="-1">Chennai<span>Five Mysteries</span></h1>
           <nav class="menu-actions" id="main-menu-actions" aria-label="Main menu" aria-busy="true">
@@ -34,15 +35,16 @@
             <button id="menu-options" type="button" class="quiet menu-button" disabled>Options</button>
             <button id="menu-exit" type="button" class="quiet menu-button" aria-haspopup="dialog" disabled>Exit</button>
           </nav>
+          <div class="title-location"><span>Featured chapter</span><strong id="title-district">01 · Mylapore</strong></div>
         </div>
-        <div class="title-location"><span>Featured chapter</span><strong id="title-district">01 · Mylapore</strong></div>
       </div>
     </section>
 
     <section id="levels-screen" class="menu-screen campaign-screen" data-chapter="1" aria-labelledby="levels-title" hidden>
-      <header class="chapter-header"><h1 id="levels-title" tabindex="-1">Choose a level</h1><button id="levels-back" type="button" class="quiet">Back</button></header>
       <div class="menu-content chapter-content">
-        <ol class="levels-list" aria-label="Campaign chapters">
+        <div class="chapter-stage">
+          <header class="chapter-header"><h1 id="levels-title" tabindex="-1">Select Chapter</h1><button id="levels-back" type="button" class="quiet">Back</button></header>
+          <ol class="levels-list" aria-label="Campaign chapters">
           <li class="level-card available">
             <span class="level-number">Chapter 01 · Mylapore</span>
             <div class="level-copy"><h2>Murder at Apartment 14B</h2><p>A damaged recorder. Four stories. One of them doesn’t fit.</p><span class="chapter-state" id="level-one-state" hidden></span></div>
@@ -68,8 +70,8 @@
             <div class="level-copy"><h2>The Stolen Bike</h2><p>Two similar bikes. Follow the one with the right plate.</p><span class="chapter-state" id="level-five-state" hidden></span></div>
             <span class="level-status" id="level-five-lock">Locked · Solve Level 4</span><button id="level-five-play" class="primary" type="button" hidden>Play Level 5</button>
           </li>
-        </ol>
-        <nav class="chapter-nav" aria-label="Browse chapters">
+          </ol>
+          <nav class="chapter-nav" aria-label="Browse chapters">
           <button id="chapter-prev" type="button" aria-label="Previous chapter" class="quiet">‹</button>
           <button type="button" data-chapter="1" aria-label="Chapter 1: Mylapore" aria-pressed="true" class="quiet"><strong>01</strong><small>Mylapore</small></button>
           <button type="button" data-chapter="2" aria-label="Chapter 2: Chennai Airport" aria-pressed="false" class="quiet"><strong>02</strong><small>Airport</small></button>
@@ -77,15 +79,17 @@
           <button type="button" data-chapter="4" aria-label="Chapter 4: Chennai Central" aria-pressed="false" class="quiet"><strong>04</strong><small>Central</small></button>
           <button type="button" data-chapter="5" aria-label="Chapter 5: Chennai Streets" aria-pressed="false" class="quiet"><strong>05</strong><small>Streets</small></button>
           <button id="chapter-next" type="button" aria-label="Next chapter" class="quiet">›</button>
-        </nav>
-        <p class="sr-only" id="chapter-announcement" aria-live="polite"></p>
+          </nav>
+          <p class="sr-only" id="chapter-announcement" aria-live="polite"></p>
+        </div>
       </div>
     </section>
 
-    <section id="options-screen" class="menu-screen" aria-labelledby="options-title" hidden>
-      <header class="menu-head"><h1 id="options-title" tabindex="-1">Options</h1><button id="options-done" class="quiet" type="button">Done</button></header>
-      <div class="menu-content">
-        <form id="preferences" class="settings-form">
+    <section id="options-screen" class="menu-screen utility-screen" aria-labelledby="options-title" hidden>
+      <div class="menu-content utility-layout">
+        <div class="utility-card">
+          <header class="menu-head"><h1 id="options-title" tabindex="-1">Options</h1><button id="options-done" class="quiet" type="button">Done</button></header>
+          <form id="preferences" class="settings-form">
           <fieldset><legend>Display</legend>
             <label><input type="radio" name="view" value="auto" checked> 3D if available</label>
             <label><input type="radio" name="view" value="map"> 2D map</label>
@@ -100,13 +104,17 @@
             <a class="audio-credits" href="./audio/CREDITS.txt" target="_blank" rel="noopener">Audio credits</a>
           </fieldset>
           <p id="settings-status" class="settings-status" role="status"></p>
-        </form>
+          </form>
+        </div>
       </div>
     </section>
 
-    <section id="exit-screen" class="menu-screen" aria-labelledby="exit-title" hidden>
-      <header class="menu-head"><h1 id="exit-title" tabindex="-1">Game closed</h1><button id="exit-back" class="quiet" type="button">Main menu</button></header>
-      <div class="menu-content"><p class="menu-description">You can close this tab. Returning to the menu won’t reset your case.</p></div>
+    <section id="exit-screen" class="menu-screen utility-screen" aria-labelledby="exit-title" hidden>
+      <div class="menu-content utility-layout"><div class="utility-card exit-card">
+        <h1 id="exit-title" tabindex="-1">Game closed</h1>
+        <p class="menu-description">You can close this tab. Returning to the menu won’t reset your case.</p>
+        <button id="exit-back" class="quiet" type="button">Main menu</button>
+      </div></div>
     </section>
 
     <section id="game-screen" aria-labelledby="game-title" hidden>
