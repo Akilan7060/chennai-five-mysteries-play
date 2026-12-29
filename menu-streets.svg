@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#21475c"/><stop offset="1" stop-color="#b4766e"/></linearGradient><linearGradient id="road" x2="0" y2="1"><stop stop-color="#516777"/><stop offset="1" stop-color="#22283d"/></linearGradient><pattern id="shops" width="15" height="11" patternUnits="userSpaceOnUse"><path d="M0 2h15" stroke="#b1c2c1" stroke-opacity=".43"/></pattern></defs>
+<rect width="1280" height="800" fill="url(#sky)"/><circle cx="802" cy="309" r="90" fill="#f5af82" opacity=".54"/><path d="M0 401 180 370 232 459 324 399 443 429 529 361 611 412 718 385 817 449 924 400 1072 446 1280 360V650H0Z" fill="#344351"/>
+<path d="M0 659 430 487 881 488 1280 656V800H0Z" fill="url(#road)"/><path d="M388 800 615 549m453 251L812 549" stroke="#f9be89" stroke-width="6" stroke-dasharray="34 37" opacity=".55"/>
+<path d="M833 305 1107 245 1280 290V665L832 550Z" fill="#273849"/><path d="M847 355 1106 300 1280 338v299L846 526Z" fill="#826477"/><path d="M1020 432 1232 443v172l-212-55Z" fill="#344d5d"/><path d="M1020 432 1232 443v172l-212-55Z" fill="url(#shops)"/>
+<path d="M1006 401 1239 406v34l-233-17Z" fill="#315b63" stroke="#f6bf9a" stroke-width="5"/><text x="1124" y="426" fill="#f8e3b2" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" font-weight="bold">EAST GARAGE</text>
+<path d="M617 411 724 383 823 400 814 524 622 524Z" fill="#51445b"/><path d="M625 436H812l18 27H603Z" fill="#d09172"/><path d="M727 436h22l3 27h-27m-69-27h20l-8 27h-26m139-27h20l14 27h-28" fill="#f3d0a6"/>
+<g fill="#202538" stroke="#a5c4c7" stroke-width="7"><circle cx="814" cy="649" r="49"/><circle cx="1026" cy="651" r="49"/></g>
+<path d="m814 649 68-72 82 18 63 55m-108-1 69-93 41-14" fill="none" stroke="#88a7ad" stroke-width="15"/>
+<path d="m813 600 45-33 55-2 45 30-64 24-70-8Z" fill="#477183" stroke="#222c3d" stroke-width="7"/><path d="m824 596 64-20 49 15" fill="none" stroke="#e19760" stroke-width="10"/><path d="m851 602 21-8 12 10-25 9Z" fill="#c6d9d6"/>
+<path d="M0 352Q295 252 591 406T1280 251" fill="none" stroke="#2f2e46" stroke-width="4" opacity=".75"/>
+</svg>

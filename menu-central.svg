@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#222949"/><stop offset="1" stop-color="#a26d67"/></linearGradient><linearGradient id="hall" x2=".1" y2="1"><stop stop-color="#a36251"/><stop offset="1" stop-color="#623b44"/></linearGradient><radialGradient id="lamp"><stop stop-color="#ffcf83"/><stop offset="1" stop-color="#ffb971" stop-opacity="0"/></radialGradient><pattern id="brick" width="38" height="17" patternUnits="userSpaceOnUse"><path d="M0 0H38M0 9H38M17 0V9M30 9V17" stroke="#e3a976" stroke-opacity=".17" fill="none"/></pattern></defs>
+<path fill="url(#sky)" d="M0 0h1280v800H0z"/><circle fill="#eeb48c" cx="1051" cy="218" r="82" opacity=".52"/><path d="M0 492 255 420 520 433 765 386 1280 449V800H0Z" fill="#30384b"/>
+<path d="M170 441 343 303 434 360 526 261 615 363 791 350 921 297 1124 365 1279 338V686H179Z" fill="#382d43"/>
+<path id="walls" d="M187 430 340 321 431 381 527 285 615 386 792 368 921 319 1125 386 1280 360V683H187Z" fill="url(#hall)"/><use href="#walls" fill="url(#brick)"/>
+<path d="M700 383V169L719 142 741 142 768 76 796 143 820 143 840 169V390Z" fill="#814c4d" stroke="#443344" stroke-width="9"/>
+<path d="M702 169H838M700 252H839M700 290H838M701 359H839" stroke="#cc9471" stroke-width="10"/>
+<circle cx="769" cy="211" r="30" fill="#efd7ac" stroke="#473047" stroke-width="8"/><path d="M769 194v18l14 7" fill="none" stroke="#563b4d" stroke-width="5"/>
+<path d="M188 472H1280M188 616H1280" stroke="#d29674" stroke-width="11"/>
+<g fill="#ffc587" stroke="#cf926b" stroke-width="11"><path d="M621 613V538a31 31 0 0 1 62 0v75z"/><path d="M730 613V538a40 40 0 0 1 80 0v75z"/><path d="M864 613V537a31 31 0 0 1 62 0v76z"/><path d="M992 613V537a31 31 0 0 1 62 0v76z"/><path d="M1125 613V537a31 31 0 0 1 62 0v76z"/></g>
+<path d="M146 650h1134v150H0Z" fill="#3f4050"/><path d="M408 800 679 645m41 155 37-155m259 155L838 645" stroke="#d4a68b" stroke-opacity=".31" stroke-width="7"/>
+<circle cx="870" cy="620" r="230" fill="url(#lamp)" opacity=".3"/><path d="M647 442h248" stroke="#edaf88" stroke-width="5"/><text x="770" y="431" text-anchor="middle" fill="#f5d2a2" font-family="Georgia,serif" font-size="26" letter-spacing="5">CHENNAI CENTRAL</text>
+</svg>
