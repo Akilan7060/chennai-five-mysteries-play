@@ -7,9 +7,9 @@
   <meta name="description" content="Solve five walkable detective cases across Chennai, from Mylapore and the airport to the museum, Central station, and the city streets.">
   <title>Chennai: Five Mysteries</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-CRzTM8nX.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-WSY-MgiV.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-C8LefHzm.css">
+  <script type="module" crossorigin src="./assets/index-DMkRUpJJ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-ELE7vbco.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DdatGAQh.css">
 </head>
 <body>
   <div class="app-shell">
@@ -19,6 +19,7 @@
       <h1 id="game-title" tabindex="-1">Mylapore Mystery</h1><span id="case-badge" class="case-badge" hidden>Case closed</span>
     </div>
     <nav id="game-tools" class="mast-actions" aria-label="Game controls" hidden>
+      <button id="auto-play" type="button" data-auto-toggle aria-pressed="false" title="Play and save the current case automatically">Auto Play</button>
       <button id="notebook" class="quiet accent" type="button" aria-haspopup="dialog" aria-keyshortcuts="N"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM8 3v18m3-13h5m-5 4h5"/></svg><span class="hud-button-label">Notes</span><span id="clue-count">0</span></button>
       <button id="pause-game" class="quiet pause-button" type="button" aria-haspopup="dialog" aria-keyshortcuts="Escape"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></svg><span class="hud-button-label">Pause</span></button>
     </nav>
@@ -28,7 +29,8 @@
       <div class="menu-content title-layout">
         <div class="title-actions">
           <div class="title-insignia" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 2.5 45.5 24 24 45.5 2.5 24Z"/><circle cx="21" cy="21" r="7"/><path d="m26.5 26.5 7 7M21 18v6m-3-3h6"/></svg></div>
-          <p class="title-kicker">A detective game</p>
+          <div id="home-postcard"></div>
+          <p class="title-kicker">Five neighbourhood mysteries · Chennai</p>
           <h1 id="home-title" tabindex="-1">Chennai<span>Five Mysteries</span></h1>
           <nav class="menu-actions" id="main-menu-actions" aria-label="Main menu" aria-busy="true">
             <button id="menu-play" type="button" class="primary menu-button" disabled>Play<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
