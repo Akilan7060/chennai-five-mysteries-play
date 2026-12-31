@@ -7,9 +7,9 @@
   <meta name="description" content="Solve five walkable detective cases across Chennai, from Mylapore and the airport to the museum, Central station, and the city streets.">
   <title>Chennai: Five Mysteries</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-MawMFKoq.js"></script>
+  <script type="module" crossorigin src="./assets/index-BV-DoYTo.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-B9RELC1D.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-Kwi6-4mI.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-hjPaU4Zo.css">
 </head>
 <body>
   <div class="app-shell">
@@ -30,7 +30,7 @@
         <div class="title-actions">
           <div class="title-insignia" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 2.5 45.5 24 24 45.5 2.5 24Z"/><circle cx="21" cy="21" r="7"/><path d="m26.5 26.5 7 7M21 18v6m-3-3h6"/></svg></div>
           <div id="home-postcard"></div>
-          <p class="title-kicker">Five neighbourhood mysteries · Chennai</p>
+          <p class="title-kicker">A detective adventure set in Chennai</p>
           <h1 id="home-title" tabindex="-1">Chennai<span>Five Mysteries</span></h1>
           <nav class="menu-actions" id="main-menu-actions" aria-label="Main menu" aria-busy="true">
             <button id="menu-play" type="button" class="primary menu-button" disabled>Play<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
@@ -45,7 +45,7 @@
     <section id="levels-screen" class="menu-screen campaign-screen" data-chapter="1" aria-labelledby="levels-title" hidden>
       <div class="menu-content chapter-content">
         <div class="chapter-stage">
-          <header class="chapter-header"><h1 id="levels-title" tabindex="-1">Select Chapter</h1><button id="levels-back" type="button" class="quiet">Back</button></header>
+          <header class="chapter-header"><h1 id="levels-title" tabindex="-1">Choose a case</h1><button id="levels-back" type="button" class="quiet">Back</button></header>
           <ol class="levels-list" aria-label="Campaign chapters">
           <li class="level-card available">
             <span class="level-number">Chapter 01 · Mylapore</span>
@@ -99,13 +99,16 @@
           <fieldset><legend>Controls</legend>
             <label><input id="control-hints" type="checkbox" name="hints" checked> Show control hints</label>
           </fieldset>
-          <fieldset><legend>Audio</legend>
-            <div id="music-volume-slot"></div>
-            <label><input id="theme-music" type="checkbox" name="music" checked> Enable theme music</label>
-            <label><input id="footstep-sounds" type="checkbox" name="footsteps" checked> Footsteps</label>
-            <label><input id="button-sounds" type="checkbox" name="sounds" checked> Button, door and alert sounds</label>
-            <a class="audio-credits" href="./audio/CREDITS.txt" target="_blank" rel="noopener">Audio credits</a>
-          </fieldset>
+          <details id="options-sound" class="sound-card">
+            <summary><strong>Sound</strong><span>Music and effects</span></summary>
+            <div class="sound-settings">
+              <div id="music-volume-slot"></div>
+              <label><input id="theme-music" type="checkbox" name="music" checked> Play music</label>
+              <label><input id="footstep-sounds" type="checkbox" name="footsteps" checked> Footsteps</label>
+              <label><input id="button-sounds" type="checkbox" name="sounds" checked> Other sound effects</label>
+              <a class="audio-credits" href="./audio/CREDITS.txt" target="_blank" rel="noopener">Audio credits</a>
+            </div>
+          </details>
           <p id="settings-status" class="settings-status" role="status"></p>
           </form>
         </div>
@@ -123,6 +126,7 @@
     <section id="game-screen" aria-labelledby="game-title" hidden>
     <div class="layout field-layout focused-layout">
       <section class="mission-guide" aria-labelledby="lead-text">
+        <span class="next-step-label" id="next-step-label">Next step</span>
         <header class="task-heading"><h2 id="lead-text"></h2></header>
         <div class="objective-phase">
           <span id="phase-label" class="sr-only">Search 14B</span>
@@ -140,7 +144,7 @@
         </div>
         <div class="guide-action"><button id="guide" class="guide-button" type="button" aria-describedby="action-hint">Walk to Apartment 14B</button><p id="action-hint" class="sr-only" aria-live="polite">Use the waypoint to move.</p></div>
         <details class="minimap" id="minimap" open>
-          <summary id="map-summary">Mini map</summary>
+          <summary id="map-summary">Map</summary>
           <svg id="minimap-plan" viewBox="0 0 320 178" role="img" aria-label="Floor plan. The mint arrow marks your position. The gold marker and dotted line mark the next stop and route." aria-describedby="minimap-next"></svg>
           <p id="minimap-next" class="minimap-next">Next: Apartment 14B</p>
         </details>
